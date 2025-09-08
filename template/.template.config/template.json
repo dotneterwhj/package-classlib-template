@@ -1,0 +1,19 @@
+{
+    "$schema": "http://json.schemastore.org/template",
+    "author": "Abner Wu",
+    "classifications": [
+        "Common",
+        "Library",
+        "Console"
+    ],
+    "identity": "Package.ClassLib",
+    "name": "Package.ClassLib",
+    "shortName": "packagelib",
+    "tags": {
+        "language": "C#",
+        "type": "project"
+    },
+    "sourceName": "MyClassLibrary",
+    "preferNameDirectory": true,
+    "symbols": {}
+}
